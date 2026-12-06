@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 | [Campaign Bookend Engagement](./practice/sql/campaign-bookend-engagement) | SQL | Hard | 2026-10-09 |
 | [First Interaction Credit](./practice/sql/first-interaction-credit) | SQL | Hard | 2026-10-07 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-07 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-10-06 |
+| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-10-06 |
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-10-06 |
 | [The Tail Finder](./practice/python/the-tail-finder) | Python | Medium | 2026-10-05 |
 | [Longest Running Pipeline](./practice/sql/longest-running-pipeline) | SQL | Medium | 2026-10-05 |
