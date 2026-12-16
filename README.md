@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-12-16 |
 | [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Medium | 2026-12-16 |
 | [Rush Hour API Latency](./practice/sql/rush-hour-api-latency) | SQL | Medium | 2026-12-16 |
 | [Top Users by Session Time](./practice/sql/top-users-by-session-time) | SQL | Easy | 2026-12-16 |
