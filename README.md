@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-12-16 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-12-16 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-16 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-16 |
