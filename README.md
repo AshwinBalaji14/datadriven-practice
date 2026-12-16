@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Price Check](./practice/sql/price-check) | SQL | Medium | 2026-12-16 |
 | [Where the Heat Pools](./practice/sql/where-the-heat-pools) | SQL | Medium | 2026-12-16 |
 | [Top Alert Resolvers](./practice/sql/top-alert-resolvers) | SQL | Medium | 2026-12-16 |
 | [Still Breathing](./practice/sql/still-breathing) | SQL | Medium | 2026-12-16 |
