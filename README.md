@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Still Breathing](./practice/sql/still-breathing) | SQL | Medium | 2026-12-16 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-12-16 |
 | [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-12-16 |
 | [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Medium | 2026-12-16 |
