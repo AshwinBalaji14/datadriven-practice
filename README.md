@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-16 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-12-16 |
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-11-05 |
 | [After the Handshake](./practice/sql/after-the-handshake) | SQL | Hard | 2026-11-05 |
