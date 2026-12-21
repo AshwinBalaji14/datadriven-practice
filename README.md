@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-12-21 |
 | [The Loudest Failures](./practice/sql/the-loudest-failures) | SQL | Medium | 2026-12-21 |
 | [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-12-21 |
 | [Endless Scroll](./practice/sql/endless-scroll) | SQL | Medium | 2026-12-21 |
