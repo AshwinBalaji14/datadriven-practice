@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 | [The Tree Measurer](./practice/python/the-tree-measurer) | Python | Medium | 2026-10-26 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-10-26 |
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-10-10 |
-| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-10-10 |
+| [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-10 |
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-10-10 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-10-09 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-10-09 |
