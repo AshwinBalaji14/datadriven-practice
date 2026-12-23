@@ -28,7 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 | [Rush Hour API Latency](./practice/sql/rush-hour-api-latency) | SQL | Medium | 2026-12-16 |
 | [Top Users by Session Time](./practice/sql/top-users-by-session-time) | SQL | Easy | 2026-12-16 |
 | [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Medium | 2026-12-16 |
-| [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-12-16 |
+| [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-12-16 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-12-16 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-16 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-16 |
