@@ -53,7 +53,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 | [Love at First Ad](./practice/sql/love-at-first-ad) | SQL | Medium | 2026-10-07 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-07 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-06 |
-| [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-10-06 |
+| [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-10-06 |
 | [The Tail Finder](./practice/python/the-tail-finder) | Python | Medium | 2026-10-05 |
 | [Taking Its Sweet Time](./practice/sql/taking-its-sweet-time) | SQL | Medium | 2026-10-05 |
 
