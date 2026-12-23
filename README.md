@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 | [Campaign Click Rate](./practice/sql/campaign-click-rate) | SQL | Hard | 2026-11-04 |
 | [The Roll Call](./practice/python/the-roll-call) | Python | Easy | 2026-10-26 |
 | [The Last Word](./practice/python/the-last-word) | Python | Easy | 2026-10-26 |
-| [The Tree Measurer](./practice/python/the-tree-measurer) | Python | Medium | 2026-10-26 |
+| [Reasonable Doubt](./practice/python/reasonable-doubt) | Python | Medium | 2026-10-26 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-10-26 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-10-10 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-10 |
