@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-12-16 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-12-16 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-16 |
-| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-16 |
+| [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-16 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-12-16 |
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-11-05 |
 | [After the Handshake](./practice/sql/after-the-handshake) | SQL | Hard | 2026-11-05 |
