@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 | [Endless Scroll](./practice/sql/endless-scroll) | SQL | Medium | 2026-12-21 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-12-21 |
 | [The Open Question](./practice/sql/the-open-question) | SQL | Hard | 2026-12-21 |
-| [The Full Picture](./practice/sql/the-full-picture) | SQL | Hard | 2026-12-21 |
+| [Earning Their Keep](./practice/sql/earning-their-keep) | SQL | Hard | 2026-12-21 |
 | [Year-over-Year Content Launches](./practice/sql/year-over-year-content-launches) | SQL | Hard | 2026-12-21 |
 | [Price Check](./practice/sql/price-check) | SQL | Medium | 2026-12-16 |
 | [Where the Heat Pools](./practice/sql/where-the-heat-pools) | SQL | Medium | 2026-12-16 |
