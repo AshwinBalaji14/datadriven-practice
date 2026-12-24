@@ -45,7 +45,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-10-10 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-10-09 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-10-09 |
-| [Allocations in Top Spending Region](./practice/sql/allocations-in-top-spending-region) | SQL | Hard | 2026-10-09 |
+| [Put It on Their Tab](./practice/sql/put-it-on-their-tab) | SQL | Hard | 2026-10-09 |
 | [A Year to Forget](./practice/sql/a-year-to-forget) | SQL | Hard | 2026-10-09 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-10-09 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-10-09 |
