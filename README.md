@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-12-16 |
 | [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-12-16 |
 | [The Breaking Years](./practice/sql/the-breaking-years) | SQL | Medium | 2026-12-16 |
-| [Rush Hour API Latency](./practice/sql/rush-hour-api-latency) | SQL | Medium | 2026-12-16 |
+| [The Long Afternoon](./practice/sql/the-long-afternoon) | SQL | Medium | 2026-12-16 |
 | [Time Well Spent](./practice/sql/time-well-spent) | SQL | Easy | 2026-12-16 |
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-12-16 |
 | [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-12-16 |
