@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 | [Saw It Through](./practice/sql/saw-it-through) | SQL | Medium | 2026-12-16 |
 | [Still Breathing](./practice/sql/still-breathing) | SQL | Medium | 2026-12-16 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-12-16 |
-| [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-12-16 |
+| [Out of Five Stars](./practice/sql/out-of-five-stars) | SQL | Medium | 2026-12-16 |
 | [The Breaking Years](./practice/sql/the-breaking-years) | SQL | Medium | 2026-12-16 |
 | [The Long Afternoon](./practice/sql/the-long-afternoon) | SQL | Medium | 2026-12-16 |
 | [Time Well Spent](./practice/sql/time-well-spent) | SQL | Easy | 2026-12-16 |
