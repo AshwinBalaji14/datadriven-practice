@@ -1,6 +1,6 @@
 # The Roll Call
 
-*Every value is waiting for its name.*
+*Change places and you change names*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_roll_call)
 
