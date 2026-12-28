@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Big Talkers](./practice/sql/big-talkers) | SQL | Medium | 2026-12-28 |
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-12-28 |
 | [No Hands on Deck](./practice/sql/no-hands-on-deck) | SQL | Hard | 2026-12-28 |
 | [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-12-28 |
