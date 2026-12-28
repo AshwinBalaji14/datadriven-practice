@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [No Hands on Deck](./practice/sql/no-hands-on-deck) | SQL | Hard | 2026-12-28 |
 | [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-12-28 |
 | [Top Shelf](./practice/sql/top-shelf) | SQL | Hard | 2026-12-28 |
 | [When They Opened](./practice/sql/when-they-opened) | SQL | Medium | 2026-12-21 |
