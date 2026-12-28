@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Working Models](./practice/sql/working-models) | SQL | Easy | 2026-12-28 |
 | [Old Faces, New Year](./practice/sql/old-faces-new-year) | SQL | Easy | 2026-12-28 |
 | [The Heaviest Carts](./practice/sql/the-heaviest-carts) | SQL | Medium | 2026-12-28 |
 | [Big Talkers](./practice/sql/big-talkers) | SQL | Medium | 2026-12-28 |
