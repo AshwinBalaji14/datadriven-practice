@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ashwin_balaji_14), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Price of Connection](./practice/sql/the-price-of-connection) | SQL | Easy | 2026-12-28 |
 | [The Final Cut](./practice/sql/the-final-cut) | SQL | Easy | 2026-12-28 |
 | [Working Models](./practice/sql/working-models) | SQL | Easy | 2026-12-28 |
 | [Old Faces, New Year](./practice/sql/old-faces-new-year) | SQL | Easy | 2026-12-28 |
